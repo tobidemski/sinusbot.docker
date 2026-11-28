@@ -25,7 +25,7 @@ WORKDIR /opt/sinusbot
 ADD installer.sh .
 RUN chmod 755 installer.sh
 
-ADD sinusbot.1.0.2-amd64.tar.bz2 .
+COPY sinusbot.1.0.2-amd64.tar.bz2 .
 # Download/Install SinusBot
 RUN bash installer.sh sinusbot
 

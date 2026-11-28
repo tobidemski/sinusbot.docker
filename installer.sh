@@ -10,6 +10,7 @@ case "$1" in
 "sinusbot")
 	echo "Downloading SinusBot..."
 	tar xjf sinusbot.1.0.2-amd64.tar.bz2
+	rm xjf sinusbot.1.0.2-amd64.tar.bz2
 	chmod 755 sinusbot
 	mv scripts default_scripts
 	ln -s data/private.dat private.dat
